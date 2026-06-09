@@ -1,0 +1,415 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Check your answers template – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block containerStart %}
+  {{ govukBackLink({
+    text: "Back",
+    href: "javascript:window.history.back()"
+  }) }}
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds-from-desktop">
+
+      <h1 class="govuk-heading-xl">
+        Check your answers before sending your application
+      </h1>
+
+<h2 class="govuk-heading-m">Your request</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "Who is this request for?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change", visuallyHiddenText: "who this request is for" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Your details</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "First name" },
+      value: { text: "First" },
+      actions: { items: [{ href: "#", text: "Change", visuallyHiddenText: "first name" }] }
+    },
+    {
+      key: { text: "Last name" },
+      value: { text: "Last" },
+      actions: { items: [{ href: "#", text: "Change", visuallyHiddenText: "last name" }] }
+    },
+    {
+      key: { text: "Email" },
+      value: { text: "First.last@homeoffice.gov.uk" },
+      actions: { items: [{ href: "#", text: "Change", visuallyHiddenText: "email" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Request details</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "What is the name of your request?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "What is the protective marking?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Which DSA area does your request relate to?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Do you have a reference number? (Optional)" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Which government department?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Which Home Office portfolio does this request relate to?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Which Home Office directorate does this request relate to?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Request owner</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "First name" },
+      value: { text: "First" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Last name" },
+      value: { text: "Last" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Email" },
+      value: { text: "First.last@homeoffice.gov.uk" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Senior business sponsor</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "First name" },
+      value: { text: "First" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Last name" },
+      value: { text: "Last" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Email" },
+      value: { text: "First.last@homeoffice.gov.uk" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Business need</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "What is the business need?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "What problem are you trying to solve?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "What outcome do you need?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "How does this support DSA work?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Benefits and importance</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "What benefits will this work provide?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "How important is this request?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Funding</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "First name" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Last name" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Email" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "What is the cost centre?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+<h2 class="govuk-heading-m">Resources</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "Which DSA teams are needed, if known?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "What business staff will support this work?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Timing</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "When do you need the output?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Dependencies</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "Are there any known dependencies on other teams, systems or projects?" },
+      value: { text: "" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Describe the dependencies" },
+      value: { text: "" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Does this depend on an external supplier or third-party service?" },
+      value: { text: "" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Describe the dependencies" },
+      value: { text: "" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Data</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "Will you need to provide data to DSA?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Explain what data you will provide" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "How much data is involved?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Which DSA datasets are needed?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Restricted dataset</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "Do you need access to restricted datasets?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Why is this data needed?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Why is this amount of data necessary?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Select the legal justification for using restricted data" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Data protection</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "Has a Data Protection Impact Assessment (DPIA) been completed?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "What is the reference number?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Will the work use personal data?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Will the output include personal data?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Will the output be shared outside the Home Office?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Could this work affect people?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Could it affect people differently based on protected characteristics?" },
+      value: { text: "" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "Has an Equality Impact Assessment (EIA) been completed?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "What is the legal basis for processing personal data?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "How will the data be stored and deleted securely?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Data sharing</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "Who will receive the data that results from this request?" },
+      value: { text: "Text" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Upload your supporting documents (optional)</h2>
+{{ govukSummaryList({
+  rows: [
+    {
+      key: { text: "File 1.png" },
+      value: { text: "" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "File 2.jpg" },
+      value: { text: "" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    },
+    {
+      key: { text: "File 3.doc" },
+      value: { text: "" },
+      actions: { items: [{ href: "#", text: "Change" }] }
+    }
+  ]
+}) }}
+
+      <h2 class="govuk-heading-m">
+        Now send your application
+      </h2>
+
+      <p>
+        By submitting this application you are confirming that, to the best of your knowledge, the details you are providing are correct.
+      </p>
+
+      <form action="/confirmation" method="post" novalidate>
+
+        {{ govukButton({
+          text: "Accept and send"
+        }) }}
+
+      </form>
+
+    </div>
+  </div>
+{% endblock %}

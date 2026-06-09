@@ -1,12 +1,9 @@
-# Node.js ignores
+.cypress/
+.netlify/
+.serverless/
+dist/
 node_modules/
-
-# Prototype ignores - per-user
-.tmp/
-.env
-migrate.log
-usage-data-config.json
-
-# General ignores
-.DS_Store
-.idea
+package-lock.json
+pkg/
+pnpm-lock.yaml
+tsconfig.tsbuildinfo
